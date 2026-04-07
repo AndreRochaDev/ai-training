@@ -16,6 +16,7 @@ Each session is a self-contained module covering a specific topic — navigate t
 | [The Silent Silo](sessions/the-silent-silo/) | The profound effects of AI on software development culture & team dynamics | [Slides](sessions/the-silent-silo/slides/The%20Silent%20Silo.md) |
 | [GitHub Copilot for Teams](sessions/github-copilot-for-teams/) | Practical guidance for development teams adopting GitHub Copilot effectively | [Session 1 — Setup & Responsible Use](sessions/github-copilot-for-teams/guides/session-01-setup-and-responsible-use.md) · [Session 2 — Prompts, Instructions & Impact](sessions/github-copilot-for-teams/guides/session-02-prompts-instructions-and-impact.md) |
 | [Conway's Law & Enterprise AI](sessions/conways-law-ai/) | How your organisation's communication structure determines the success of your AI strategy | [Session 1 — Conway's Law & Enterprise AI](sessions/conways-law-ai/guides/session-01-conways-law-and-enterprise-ai.md) |
+| [MCP with Figma & Pencil.dev](sessions/mcp-figma-pencil/) | Connecting your AI agent directly to design tools to close the gap between design and code | [Session 1 — Setup & Basic Tasks](sessions/mcp-figma-pencil/guides/session-01-setup-and-basic-tasks.md) · [Session 2 — Real-World Use Cases](sessions/mcp-figma-pencil/guides/session-02-real-world-use-cases.md) |
 
 ---
 
