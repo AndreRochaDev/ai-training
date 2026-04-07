@@ -10,11 +10,12 @@ Each session is a self-contained module covering a specific topic — navigate t
 
 ## Sessions
 
-| Session | Description |
-|---|---|
-| [AI-Augmented Development](sessions/ai-augmented-development/) | How to integrate AI tools into your development workflow to boost productivity and code quality |
-| [The Silent Silo](sessions/the-silent-silo/) | The profound effects of AI on software development culture & team dynamics |
-| [GitHub Copilot for Teams](sessions/github-copilot-for-teams/) | Practical guidance for development teams adopting GitHub Copilot effectively |
+| Session | Description | Guides |
+|---|---|---|
+| [AI-Augmented Development](sessions/ai-augmented-development/) | A five-pillar framework for harnessing AI speed while enforcing human-grade quality standards | [Session 1 — Welcome & The AI Paradox](sessions/ai-augmented-development/guides/session-01-welcome.md) · [Session 2 — What Is an AI Agent?](sessions/ai-augmented-development/guides/session-02-what-is-an-ai-agent.md) · [Session 3 — Five Pillars Overview](sessions/ai-augmented-development/guides/session-03-five-pillars-overview.md) · [Session 4 — Machine-Ready Contracts](sessions/ai-augmented-development/guides/session-04-machine-ready-contracts.md) · [Session 5 — Codifying Expertise](sessions/ai-augmented-development/guides/session-05-codifying-expertise.md) · [Session 6 — Compliant Execution](sessions/ai-augmented-development/guides/session-06-compliant-execution.md) · [Session 7 — Human-as-Trainer](sessions/ai-augmented-development/guides/session-07-human-as-trainer.md) · [Session 8 — Final Quality Gates](sessions/ai-augmented-development/guides/session-08-final-quality-gates.md) |
+| [The Silent Silo](sessions/the-silent-silo/) | The profound effects of AI on software development culture & team dynamics | [Slides](sessions/the-silent-silo/slides/The%20Silent%20Silo.md) |
+| [GitHub Copilot for Teams](sessions/github-copilot-for-teams/) | Practical guidance for development teams adopting GitHub Copilot effectively | [Session 1 — Setup & Responsible Use](sessions/github-copilot-for-teams/guides/session-01-setup-and-responsible-use.md) · [Session 2 — Prompts, Instructions & Impact](sessions/github-copilot-for-teams/guides/session-02-prompts-instructions-and-impact.md) |
+| [Conway's Law & Enterprise AI](sessions/conways-law-ai/) | How your organisation's communication structure determines the success of your AI strategy | [Session 1 — Conway's Law & Enterprise AI](sessions/conways-law-ai/guides/session-01-conways-law-and-enterprise-ai.md) |
 
 ---
 
