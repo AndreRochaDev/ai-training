@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:octagonal-braid-007.notion.site)"
+      "WebFetch(domain:octagonal-braid-007.notion.site)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:oraios.github.io)"
     ]
   }
 }

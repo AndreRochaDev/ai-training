@@ -18,6 +18,7 @@ Each session is a self-contained module covering a specific topic — navigate t
 | [Conway's Law & Enterprise AI](sessions/conways-law-ai/) | How your organisation's communication structure determines the success of your AI strategy | [Session 1 — Conway's Law & Enterprise AI](sessions/conways-law-ai/guides/session-01-conways-law-and-enterprise-ai.md) |
 | [MCP with Figma & Pencil.dev](sessions/mcp-figma-pencil/) | Connecting your AI agent directly to design tools to close the gap between design and code | [Session 1 — Setup & Basic Tasks](sessions/mcp-figma-pencil/guides/session-01-setup-and-basic-tasks.md) · [Session 2 — Real-World Use Cases](sessions/mcp-figma-pencil/guides/session-02-real-world-use-cases.md) |
 | [Prompt Engineering for Developers](sessions/prompt-engineering-for-devs/) | The craft of communicating with AI models — practical patterns for consistent, high-quality output | [Session 1 — Foundations](sessions/prompt-engineering-for-devs/guides/session-01-foundations.md) · [Session 2 — Advanced Patterns](sessions/prompt-engineering-for-devs/guides/session-02-advanced-patterns.md) |
+| [Serena MCP](sessions/serena-mcp/) | Symbol-level AI tooling for large codebases — giving your agent the navigation and refactoring capabilities of an IDE | [Session 1 — What Is Serena & Setup](sessions/serena-mcp/guides/session-01-what-is-serena-and-setup.md) · [Session 2 — Common Use Cases](sessions/serena-mcp/guides/session-02-common-use-cases.md) |
 
 ---
 
